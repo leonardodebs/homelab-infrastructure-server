@@ -1,0 +1,8 @@
+[Unit]
+Description=Checa se o Lenovo (automation) esta acessivel na rede
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=leonardo
+ExecStart=/home/leonardo/homelab-infrastructure-server/scripts/check-lenovo.sh
