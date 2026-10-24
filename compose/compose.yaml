@@ -87,6 +87,8 @@ services:
       DIUN_NOTIF_MAIL_TO: leonardodebs@gmail.com
       DIUN_NOTIF_TELEGRAM_TOKENFILE: /run/secrets/telegram-bot-token
       DIUN_NOTIF_TELEGRAM_CHATIDS: "1502666572"
+      DIUN_NOTIF_TELEGRAM_TEMPLATEBODY: |-
+        {{ if .Entry.Image.HubLink }}[{{ .Entry.Image.Domain }}/{{ .Entry.Image.Path }}:{{ .Entry.Image.Tag }}]({{ .Entry.Image.HubLink }}){{ else }}{{ .Entry.Image.Domain }}/{{ .Entry.Image.Path }}:{{ .Entry.Image.Tag }}{{ end }} {{ if (eq .Entry.Status "new") }}disponivel{{ else }}atualizada{{ end }} (host: {{ escapeMarkdown .Meta.Hostname }})
     volumes:
       - diun_data:/data
       - /var/run/docker.sock:/var/run/docker.sock
