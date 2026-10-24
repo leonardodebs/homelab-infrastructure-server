@@ -85,10 +85,13 @@ services:
       DIUN_NOTIF_MAIL_PASSWORDFILE: /run/secrets/diun-mail-password
       DIUN_NOTIF_MAIL_FROM: leonardodebs@gmail.com
       DIUN_NOTIF_MAIL_TO: leonardodebs@gmail.com
+      DIUN_NOTIF_TELEGRAM_TOKENFILE: /run/secrets/telegram-bot-token
+      DIUN_NOTIF_TELEGRAM_CHATIDS: "1502666572"
     volumes:
       - diun_data:/data
       - /var/run/docker.sock:/var/run/docker.sock
       - ../config/diun/mail-password:/run/secrets/diun-mail-password:ro
+      - /home/leonardo/.config/homelab-alerts/telegram-bot-token:/run/secrets/telegram-bot-token:ro
     healthcheck:
       test: ["CMD", "diun", "healthcheck"]
       interval: 30s
