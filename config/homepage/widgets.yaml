@@ -1,0 +1,20 @@
+---
+- glances:
+    label: Automation
+    url: http://192.168.15.3:61208
+    version: 4
+    cpu: true
+    mem: true
+    disk: /host
+- openmeteo:
+    label: Goiania
+    latitude: -16.6869
+    longitude: -49.2648
+    timezone: America/Sao_Paulo
+    units: metric
+    cache: 5
+- resources:
+    label: Sentinel
+    cpu: true
+    memory: true
+    disk: /

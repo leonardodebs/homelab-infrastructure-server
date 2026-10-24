@@ -1,0 +1,64 @@
+---
+- Automation (Lenovo M900):
+    - OpenClaw:
+        href: https://192.168.15.3
+        description: Assistente pessoal
+        icon: mdi-robot
+    - Grafana:
+        href: https://192.168.15.3:3000
+        description: Metricas e paineis
+        icon: grafana.png
+    - Prometheus:
+        href: https://192.168.15.3:9090
+        description: Series temporais e alertas
+        icon: prometheus.png
+    - Portainer:
+        href: https://192.168.15.3:9443
+        description: Gestao de containers
+        icon: portainer.png
+    - n8n:
+        href: https://192.168.15.3:5678
+        description: Automacoes (Cacador de Precos, Radar de Investimentos)
+        icon: n8n.png
+    - JobOps:
+        href: http://192.168.15.3:30808
+        description: Monitor de vagas de emprego
+        icon: mdi-briefcase-search
+    - FarmaVagas:
+        href: http://192.168.15.3:30811
+        description: Monitor de vagas de farmacia
+        icon: mdi-pharmacy
+    - Cursos:
+        href: https://192.168.15.3:8443
+        description: Site estatico de cursos
+        icon: mdi-school
+    - Site Analytics:
+        href: https://192.168.15.3:5678/site-analytics/
+        description: Search Console e GA4 (leonardodebs.dev) - login necessario
+        icon: si-googleanalytics
+
+- Sentinel (Dell Wyse 3290):
+    - AdGuard Home:
+        href: https://192.168.15.2:8443
+        description: DNS e bloqueio de anuncios
+        icon: adguard-home.png
+    - Uptime Kuma:
+        href: https://192.168.15.2:3001
+        description: Monitoramento de disponibilidade
+        icon: uptime-kuma.png
+    - Portainer:
+        href: https://192.168.15.2:9443
+        description: Gestao de containers
+        icon: portainer.png
+    - Backrest:
+        href: https://192.168.15.2:9899
+        description: Backup restic (interface web)
+        icon: mdi-backup-restore
+    - HomeLab Web:
+        href: https://192.168.15.2:8080
+        description: Pagina de apresentacao do projeto
+        icon: mdi-file-document
+    - ntopng:
+        href: https://192.168.15.2:3000
+        description: Monitor de trafego de rede
+        icon: mdi-chart-line

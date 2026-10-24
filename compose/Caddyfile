@@ -69,3 +69,12 @@ https://{$SERVER_IP}:9899 {
 	tls internal
 	reverse_proxy 127.0.0.1:9898
 }
+
+homepage.home.arpa {
+	reverse_proxy 127.0.0.1:8084
+}
+
+https://{$SERVER_IP}:8083 {
+	tls internal
+	reverse_proxy 127.0.0.1:8084
+}

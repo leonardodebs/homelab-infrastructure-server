@@ -140,6 +140,21 @@ services:
     labels:
       - diun.enable=true
 
+  homepage:
+    image: ghcr.io/gethomepage/homepage:latest
+    container_name: homepage
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+    environment:
+      HOMEPAGE_ALLOWED_HOSTS: homepage.home.arpa,${SERVER_IP}:8083
+    ports:
+      - "127.0.0.1:8084:3000"
+    volumes:
+      - ../config/homepage:/app/config
+    labels:
+      - diun.enable=true
+
 volumes:
   portainer_data:
   adguard_work:
