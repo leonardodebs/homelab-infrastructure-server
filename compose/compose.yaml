@@ -12,6 +12,11 @@ services:
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
       - portainer_data:/data
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: "3"
     labels:
       - diun.enable=true
 
@@ -25,6 +30,11 @@ services:
     volumes:
       - adguard_work:/opt/adguardhome/work
       - adguard_conf:/opt/adguardhome/conf
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: "3"
     labels:
       - diun.enable=true
 
@@ -38,6 +48,11 @@ services:
       - "${SERVER_IP}:3101:3001"
     volumes:
       - uptime_kuma_data:/app/data
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: "3"
     labels:
       - diun.enable=true
 
@@ -57,6 +72,11 @@ services:
       timeout: 5s
       retries: 3
       start_period: 10s
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: "3"
     labels:
       - diun.enable=true
 
@@ -100,6 +120,11 @@ services:
       timeout: 5s
       retries: 3
       start_period: 60s
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: "3"
     labels:
       - diun.enable=true
 
@@ -116,6 +141,11 @@ services:
       - ./Caddyfile:/etc/caddy/Caddyfile:ro
       - caddy_data:/data
       - caddy_config:/config
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: "3"
     labels:
       - diun.enable=true
 
@@ -142,6 +172,11 @@ services:
       # mostra stats e restaura. O executor dos backups continua sendo o systemd.
       - /srv/backup/restic:/repos/homelab:ro
       - /etc/homelab-backup/restic-password:/run/secrets/restic-password:ro
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: "3"
     labels:
       - diun.enable=true
 
@@ -157,6 +192,11 @@ services:
       - "127.0.0.1:8084:3000"
     volumes:
       - ../config/homepage:/app/config
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: "3"
     labels:
       - diun.enable=true
 
