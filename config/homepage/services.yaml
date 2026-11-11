@@ -1,5 +1,9 @@
 ---
 - Automation (Lenovo M900):
+    - Filebrowser:
+        href: https://192.168.15.3:8444
+        description: Storage para subir e baixar arquivos (~20GB)
+        icon: filebrowser.png
     - OpenClaw:
         href: https://192.168.15.3
         description: Assistente pessoal
@@ -36,10 +40,6 @@
         href: https://192.168.15.3:5678/site-analytics/
         description: Search Console e GA4 (leonardodebs.dev) - login necessario
         icon: si-googleanalytics
-    - Filebrowser:
-        href: https://192.168.15.3:8444
-        description: Storage para subir e baixar arquivos (~20GB)
-        icon: filebrowser.png
 
 - Sentinel (Dell Wyse 3290):
     - AdGuard Home:
