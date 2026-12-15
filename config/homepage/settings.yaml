@@ -3,3 +3,16 @@ theme: dark
 color: slate
 language: pt-BR
 headerStyle: clean
+# Quatro grupos lado a lado, cartões da mesma altura e bolinha verde/vermelha de status
+maxGroupColumns: 4
+useEqualHeights: true
+statusStyle: dot
+layout:
+  Dia a dia:
+    icon: mdi-home-heart
+  Projetos:
+    icon: mdi-rocket-launch
+  Monitoramento:
+    icon: mdi-chart-box-outline
+  Infraestrutura:
+    icon: mdi-server-network

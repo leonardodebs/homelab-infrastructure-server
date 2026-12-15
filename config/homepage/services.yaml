@@ -1,68 +1,100 @@
 ---
-- Automation (Lenovo M900):
+# Agrupado por uso, não por máquina. O host aparece na descrição quando importa.
+# Ícones mdi-/si- com sufixo -#cor ficam coloridos.
+# siteMonitor dos serviços do Sentinel usa o nome do container: o Homepage não alcança o IP do
+# próprio host (192.168.15.2). AdGuard e ntopng rodam na rede do host, então ficam sem status.
+
+- Dia a dia:
+    - Roteiro de estudos:
+        href: http://192.168.15.3:8089
+        description: Plano de estudos da Udemy, 2 sessões por dia
+        icon: mdi-subway-variant-#F05033
+        siteMonitor: http://192.168.15.3:8089
+    - Quadro de rotinas:
+        href: http://192.168.15.3:8087
+        description: Marcação diária das rotinas por cor
+        icon: mdi-calendar-check-#22C55E
+        siteMonitor: http://192.168.15.3:8087
+    - Guia de HQs:
+        href: http://192.168.15.3:8088
+        description: Ordem de leitura da coleção de quadrinhos
+        icon: mdi-book-open-page-variant-#F59E0B
+        siteMonitor: http://192.168.15.3:8088
+    - Cursos:
+        href: https://192.168.15.3:8443
+        description: Site estático de cursos
+        icon: mdi-school-#A78BFA
+        siteMonitor: https://192.168.15.3:8443
     - Filebrowser:
         href: https://192.168.15.3:8444
-        description: Storage para subir e baixar arquivos (~20GB)
+        description: Subir e baixar arquivos (~20 GB)
         icon: filebrowser.png
+        siteMonitor: https://192.168.15.3:8444
     - OpenClaw:
         href: https://192.168.15.3
         description: Assistente pessoal
-        icon: mdi-robot
-    - Grafana:
-        href: https://192.168.15.3:3000
-        description: Metricas e paineis
-        icon: grafana.png
-    - Prometheus:
-        href: https://192.168.15.3:9090
-        description: Series temporais e alertas
-        icon: prometheus.png
-    - Portainer:
-        href: https://192.168.15.3:9443
-        description: Gestao de containers
-        icon: portainer.png
-    - n8n:
-        href: https://192.168.15.3:5678
-        description: Automacoes (Cacador de Precos, Radar de Investimentos)
-        icon: n8n.png
-    - JobOps:
-        href: http://192.168.15.3:30808
-        description: Monitor de vagas de emprego
-        icon: mdi-briefcase-search
+        icon: mdi-robot-#38BDF8
+        siteMonitor: https://192.168.15.3
+
+- Projetos:
     - FarmaVagas:
         href: http://192.168.15.3:30811
-        description: Monitor de vagas de farmacia
-        icon: mdi-pharmacy
-    - Cursos:
-        href: https://192.168.15.3:8443
-        description: Site estatico de cursos
-        icon: mdi-school
+        description: Monitor de vagas de farmácia
+        icon: mdi-pharmacy-#34D399
+        siteMonitor: http://192.168.15.3:30811
     - Site Analytics:
         href: https://192.168.15.3:5678/site-analytics/
-        description: Search Console e GA4 (leonardodebs.dev) - login necessario
-        icon: si-googleanalytics
+        description: Search Console e GA4 do leonardodebs.dev, com login
+        icon: si-googleanalytics-#E37400
+    - n8n:
+        href: https://192.168.15.3:5678
+        description: Automações (Caçador de Preços, Radar de Investimentos)
+        icon: n8n.png
+        siteMonitor: https://192.168.15.3:5678
+    - HomeLab Web:
+        href: https://192.168.15.2:8080
+        description: Página de apresentação do projeto
+        icon: mdi-web-#94A3B8
+        siteMonitor: http://homelab-web:80
 
-- Sentinel (Dell Wyse 3290):
-    - AdGuard Home:
-        href: https://192.168.15.2:8443
-        description: DNS e bloqueio de anuncios
-        icon: adguard-home.png
+- Monitoramento:
+    - Grafana:
+        href: https://192.168.15.3:3000
+        description: Métricas e painéis
+        icon: grafana.png
+        siteMonitor: https://192.168.15.3:3000
+    - Prometheus:
+        href: https://192.168.15.3:9090
+        description: Séries temporais e alertas
+        icon: prometheus.png
+        siteMonitor: https://192.168.15.3:9090
     - Uptime Kuma:
         href: https://192.168.15.2:3001
-        description: Monitoramento de disponibilidade
+        description: Disponibilidade dos serviços
         icon: uptime-kuma.png
-    - Portainer:
-        href: https://192.168.15.2:9443
-        description: Gestao de containers
+        siteMonitor: http://uptime-kuma:3001
+    - ntopng:
+        href: https://192.168.15.2:3000
+        description: Tráfego da rede
+        icon: mdi-chart-line-#F97316
+
+- Infraestrutura:
+    - Portainer (M900):
+        href: https://192.168.15.3:9443
+        description: Containers do Lenovo M900
         icon: portainer.png
+        siteMonitor: https://192.168.15.3:9443
+    - Portainer (Sentinel):
+        href: https://192.168.15.2:9443
+        description: Containers do Dell Wyse
+        icon: portainer.png
+        siteMonitor: http://portainer:9000
+    - AdGuard Home:
+        href: https://192.168.15.2:8443
+        description: DNS e bloqueio de anúncios
+        icon: adguard-home.png
     - Backrest:
         href: https://192.168.15.2:9899
         description: Backup restic (interface web)
-        icon: mdi-backup-restore
-    - HomeLab Web:
-        href: https://192.168.15.2:8080
-        description: Pagina de apresentacao do projeto
-        icon: mdi-file-document
-    - ntopng:
-        href: https://192.168.15.2:3000
-        description: Monitor de trafego de rede
-        icon: mdi-chart-line
+        icon: mdi-backup-restore-#2DD4BF
+        siteMonitor: http://backrest:9898
